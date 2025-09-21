@@ -63,5 +63,5 @@ model = joblib.load("best_churn_model.pkl")
 preds = model.predict(new_data)
 ```
 ---
+Thank you for reading , Hope this project can help others as well
 
-Do you also want me to include **sample predictions example** (like the one you showed with probabilities) inside the README
